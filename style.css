@@ -1,0 +1,136 @@
+/* --- GENEL AYARLAR --- */
+* {
+  box-sizing: border-box; /* Taşmaları engeller */
+}
+
+body {
+  font-family: sans-serif;
+  background-color: lightblue;
+  margin: 0;
+  padding: 20px;
+}
+
+/* --- ANA YAPI (Flexbox ile 50/50 Bölünme) --- */
+.ana-kapsayici {
+  display: flex;
+  flex-wrap: wrap; /* Ekrana sığmazsa alt satıra geç */
+  gap: 30px;
+  max-width: 1000px;
+  margin: 40px auto;
+}
+
+.sol-panel, .sag-panel {
+  flex: 1; /* Kalan boşluğu eşit paylaş */
+  min-width: 320px; /* Mobilde sıkışmak yerine alt alta in */
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+h3 {
+  margin-top: 0;
+  color: #2c3e50;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+}
+
+/* --- FORM ELEMANLARI --- */
+.input-group {
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #34495e;
+}
+
+.input-group input, 
+.input-group select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+/* --- GELİŞMİŞ AYARLAR (DROPDOWN) --- */
+.dropdown-container {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.dropdown-button {
+  background-color: #7f8c8d;
+  color: white;
+  padding: 10px 15px;
+  font-size: 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.dropdown-button:hover {
+  background-color: #636e72;
+}
+
+.dropdown-content {
+  display: none; /* Başlangıçta gizli */
+  position: absolute;
+  top: 110%;
+  left: 0;
+  background-color: #ffffff;
+  min-width: 280px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+  padding: 20px;
+  border-radius: 8px;
+  z-index: 10;
+  border: 1px solid #eee;
+}
+
+.dropdown-content.show {
+  display: block; /* JS ile eklendiğinde görünür olur */
+}
+
+.dropdown-content h4 {
+  margin-top: 0;
+  color: #333;
+}
+
+/* --- HESAPLA BUTONU --- */
+.hesapla-buton {
+  width: 100%;
+  padding: 15px;
+  margin-top: 25px;
+  
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.hesapla-buton:hover {
+  background-color: #219653;
+}
+
+/* --- SONUÇ KUTUSU --- */
+.sonuc-kutusu {
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-left: 5px solid #3498db;
+  min-height: 150px;
+  border-radius: 0 5px 5px 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
